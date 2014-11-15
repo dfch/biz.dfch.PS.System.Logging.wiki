@@ -6,4 +6,4 @@ General-Guisan-Strasse 6
 CH-6300 Zug  
 Switzerland
 
-For my "Logging" related information search for "[Logging](http://d-fens.ch/?s=Logging)" on the company web site.
+For more "Logging" related information search for "[Logging](http://d-fens.ch/?s=Logging)" on the company web site.
