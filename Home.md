@@ -1,4 +1,4 @@
-DESCRIPTION
+# DESCRIPTION
 
 This repository contains the code for the d-fens PowerShell logging module. The logging module currently basically encapsulates the loig4net framework by defining helper functions.
 It provides syslog style wrapper functions in the form of "Log-Debug", "Log-Info", "Log-Error" etc. You pass a string that contains the callee to the log function and a log message in the form:
@@ -9,7 +9,7 @@ Inside the log4net configuration file the formatting options are then applied.
 
 All Cmdlets are now digitally signed.
 
-ALIASES
+# ALIASES
 
 [[Log-Dbg|Out-MessageDebug]] Alias for messages with level nnn
 
@@ -35,7 +35,7 @@ ALIASES
 
 [[Log-Emergency|Out-MessageEmergency]] Alias for messages with level EMERGENCY
 
-FUNCTIONS
+# FUNCTIONS
 
 [[Out-Message]] Main logging Cmdlet
 
