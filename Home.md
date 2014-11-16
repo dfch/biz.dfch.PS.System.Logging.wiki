@@ -9,6 +9,24 @@ Inside the log4net configuration file the formatting options are then applied.
 
 All Cmdlets are now digitally signed.
 
+## LOG4NET
+
+The module essentially encapsulates [Apache log4net](http://logging.apache.org/log4net). That means the main configuration on *how" to log is done in the [log4net configuration file](../blob/master/Log4netConfiguration.xml). Base options like destination path etc are configured in the [module configuration file](../blob/master/biz.dfch.PS.System.Logging.xml).
+
+So if you want to have the module log to the console you would configure something like this:
+
+	<appender name="ConsoleAppender" type="log4net.Appender.ConsoleAppender" > 
+		<layout type="log4net.Layout.PatternLayout"> 
+			<conversionPattern value="%date{yyyy-MM-dd HH:mm:ss.fffzzz}|%message%newline" /> 
+		</layout> 
+	</appender> 
+	<root> 
+		<level value="ALL" /> 
+		<appender-ref ref="ConsoleAppender" /> 
+	</root> 
+
+Check the end of the of the [log4net configuration file](../blob/master/Log4netConfiguration.xml#L75-79). You can also change the name of that file in the [module configuration file](../blob/master/biz.dfch.PS.System.Logging.xml#L197-L198).
+
 # ALIASES
 
 [[Log-Dbg|Out-MessageDebug]] Alias for messages with level nnn
