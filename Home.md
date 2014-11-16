@@ -7,7 +7,7 @@ It provides syslog style wrapper functions in the form of "Log-Debug", "Log-Info
 
 Inside the log4net configuration file the formatting options are then applied.
 
-In case you have questions please let me know.
+All Cmdlets are now digitally signed.
 
 ALIASES
 
