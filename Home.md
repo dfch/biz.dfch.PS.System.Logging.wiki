@@ -27,6 +27,20 @@ So if you want to have the module log to the console you would configure somethi
 
 Check the end of the of the [log4net configuration file](../blob/master/Log4netConfiguration.xml#L75-79). You can also change the name of that file in the [module configuration file](../blob/master/biz.dfch.PS.System.Logging.xml#L197-L198).
 
+# WINDOWS FILE PROTECTION
+
+This is not specific to this module, but as this is probably the first module loaded you are very likely experiencing the error while loading this module.
+
+By default, when you download the whole repo as a ZIP file, Windows might put a "Block" on the ZIP file (and all other files you extract from this archive). This eventually will stop you from loading the module with a message similar to this:
+
+	$error[0].Exception.InnerException
+	An attempt was made to load an assembly from a network location which would have caused the assembly to be sandboxed
+	in previous versions of the .NET Framework. This release of the .NET Framework does not enable CAS policy by default,
+	so this load may be dangerous. If this load is not intended to sandbox the assembly, please enable the
+	loadFromRemoteSources switch. See http://go.microsoft.com/fwlink/?LinkId=155569 for more information.
+
+You can then either use the Windows Explorer properties context menu to unblock the file or use the [Unblock-File](http://go.microsoft.com/fwlink/?LinkID=217450) Cmdlet to do that. Keep in mind that you either have to unblock the ZIP file before unpacking or unblock all files AFTER extracting.
+
 # ALIASES
 
 [[Log-Dbg|Out-MessageDebug]] Alias for messages with level nnn
