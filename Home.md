@@ -87,6 +87,6 @@ You can then either use the Windows Explorer properties context menu to unblock 
 
 [[Out-MessageEmergency]] Forwarder to Out-Message with level EMERGENCY
 
-NOTE
+# NOTE
 
 Note: there is an older version of the logging framework that only supports text logging and event logging where all logging functionality is implemented via .NET classes in PowerShell. It is considerably slower and does not support plugins. However it runs without any third-party dependencies. If you are interested have a look at it in the _archive folder.
