@@ -19,6 +19,9 @@ DESCRIPTION
     This Cmdlet writes a complete ErrorRecord to a log target including the actual ErrorRecord, the exception and a stack trace. If the exception contains inner exceptions they will be written to 
     the log target as well. Normally this Cmdlet will not be called directly but only inside a `trap` or `catch` block.
     
+    The Cmdlet sets `$fReturn` to `$true` and returns `$null` if the exception message of the ErrorRecord equals `$gotoSuccess`. No message is logged in this case. Otherwise the Cmdlet sets 
+    `$fReturn` to `$false`, sets `$OutputParameter` to `$null` and returns `$null`. If the exception message of the ErrorRecord equals `$gotoError` a terminating error is also generated.
+    
 
 PARAMETERS
 
@@ -41,8 +44,7 @@ INPUTS
     
 OUTPUTS
 
-    The Cmdlet returns set `$fReturn` to `$true` and returns its value if the exception message of the ErrorRecord equals `$gotoSuccess`. No message is logged in this case. Otherwise the Cmdlet set 
-    `$fReturn` to `$false`, set `$OutputParameter` to `$null` and returns its value. If the exception message of the ErrorRecord equals `$gotoError` a terminating error is also generated.
+    This Cmdlet does not return a value.
         
     
     
